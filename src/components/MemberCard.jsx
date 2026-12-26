@@ -1,30 +1,38 @@
-import { Landmark } from 'lucide-react';
-import Photo from './Photo.jsx';
+import React from 'react';
 
-// One box of the organogram. Reads everything from a leadership data item.
-export default function MemberCard({ member, onOpen }) {
-  const isBody = member.type === 'body';
-
-  if (isBody) {
-    return (
-      <button type="button" className="member-card body-card" onClick={() => onOpen(member)}
-        aria-label={`View details: ${member.name}`}>
-        <Landmark size={22} aria-hidden="true" />
-        <strong>{member.name}</strong>
-        <span>{member.position}</span>
-      </button>
-    );
-  }
-
+export default function MemberCard({ member }) {
   return (
-    <button type="button" className={`member-card ${member.placeholder ? 'is-placeholder' : ''}`}
-      onClick={() => onOpen(member)} aria-label={`View profile: ${member.name}, ${member.position}`}>
-      <Photo src={member.image} fallback="/images/leadership/placeholder.svg" alt={member.placeholder ? `Placeholder photo for ${member.position}` : `Photo of ${member.name}`} loading="lazy" />
-      <span className="txt">
-        <strong>{member.name}</strong>
-        <span className="position">{member.position}</span>
-        <span className="view">View profile</span>
-      </span>
-    </button>
+    <article className="leader-grid-card">
+      <div className="leader-card-photo-wrap">
+        <img
+          src={member.image || '/images/leadership/placeholder.svg'}
+          alt={member.name}
+          loading="lazy"
+          onError={(e) => {
+            e.currentTarget.src = '/images/leadership/placeholder.svg';
+          }}
+        />
+      </div>
+
+      <div className="leader-card-header">
+        <h3>{member.name}</h3>
+        <span className="leader-role">{member.position}</span>
+      </div>
+
+      <div className="leader-card-scroll">
+        <p className="leader-bio">{member.biography}</p>
+
+        {member.duties?.length > 0 && (
+          <div className="leader-duties">
+            <h4>Key Responsibilities</h4>
+            <ul className="check-list">
+              {member.duties.map((duty, idx) => (
+                <li key={idx}>{duty}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+      </div>
+    </article>
   );
 }
