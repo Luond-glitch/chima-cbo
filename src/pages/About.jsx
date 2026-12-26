@@ -172,30 +172,7 @@ export default function About() {
             ))}
           </ol>
         </div>
-      </section>
-
-      {/* AREAS OF INTERVENTION – Blended Image CTA Band */}
-      <section className="section about-blend-footer">
-        <BgImage src="/images/backgrounds/cta" />
-        <div className="home-blend-overlay" aria-hidden="true" />
-        <div className="blend-orb blend-orb-emerald" aria-hidden="true" />
-
-        <div className="container relative-z">
-          <SectionHeading
-            eyebrow="Areas of Intervention"
-            title="How our objectives translate into action"
-            text="From sustainable mineral mining with Madinix to climate-smart agriculture and youth innovation."
-          />
-
-          <div className="grid-3">
-            {programmes.slice(0, 6).map((p, i) => (
-              <Reveal key={p.id} delay={i * 75}>
-                <ProgrammeCard programme={p} />
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
+      </section>    
     </>
   );
 }

@@ -32,7 +32,7 @@ export default function Home() {
 
       {/* WHO WE ARE – Blended Landscape Image + Mesh Gradient */}
       <section className="section home-blend-hero" id="who-we-are">
-        <BgImage src="/images/backgrounds/about" />
+        <BgImage src="/images/restora.jpg" />
         <div className="home-blend-overlay" aria-hidden="true" />
         <div className="blend-orb blend-orb-emerald" aria-hidden="true" />
         <div className="blend-orb blend-orb-gold" aria-hidden="true" />
@@ -40,7 +40,7 @@ export default function Home() {
         <div className="container two-col relative-z">
           <Reveal variant="left" className="about-image-frame">
             <Photo
-              src="/images/backgrounds/about"
+              src="/images/restora.jpg"
               alt="Green restoration landscape in the drylands"
               loading="lazy"
             />
@@ -140,32 +140,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* FEATURED PROGRAMMES – Madinix first */}
-      <section className="section section-cream home-programmes-section">
-        <div className="container">
-          <SectionHeading
-            eyebrow="Programmes & Activities"
-            title="Featured programmes"
-            text="Practical, community-led initiatives making a measurable difference across Northern Kenya."
-          />
-
-          <div className="grid-3">
-            {featured.map((p, i) => (
-              <Reveal key={p.id} delay={i * 100}>
-                <ProgrammeCard programme={p} />
-              </Reveal>
-            ))}
-          </div>
-
-          <div className="center-text mt">
-            <Link to="/programmes" className="btn btn-primary btn-animated">
-              View all programmes <ArrowRight size={18} />
-            </Link>
-          </div>
-        </div>
-      </section>
-
       {/* LATEST ARTICLES */}
       <section className="section home-articles-section">
         <div className="container">
