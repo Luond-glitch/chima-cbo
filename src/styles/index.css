@@ -1190,3 +1190,126 @@
        padding: 0.6rem 0.8rem;
      }
    }
+   /* ==========================================================================
+   NAVBAR – HAMBURGER MENU & RESPONSIVE DRAWER
+   ========================================================================== */
+
+.nav-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    color: var(--forest-dark);
+    cursor: pointer;
+    padding: 0.45rem;
+    border-radius: 10px;
+    transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  }
+  
+  .nav-toggle:hover {
+    background: rgba(31, 77, 46, 0.08);
+  }
+  
+  .nav-toggle.active {
+    background: rgba(31, 77, 46, 0.14);
+    transform: scale(0.96);
+  }
+  
+  .nav-backdrop {
+    position: fixed;
+    inset: var(--nav-h) 0 0 0;
+    background: rgba(10, 25, 15, 0.45);
+    backdrop-filter: blur(4px);
+    z-index: 98;
+    animation: navFade 0.2s ease;
+  }
+  
+  @keyframes navFade {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
+  @media (max-width: 960px) {
+    .navbar {
+      z-index: 120;
+    }
+  
+    .nav-toggle {
+      display: inline-grid;
+      place-items: center;
+      position: relative;
+      z-index: 130;
+    }
+  
+    .nav-links {
+      position: fixed;
+      top: var(--nav-h);
+      left: 0;
+      right: 0;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      background: #ffffff;
+      padding: 1rem 1.5rem 1.5rem;
+      box-shadow: 0 18px 36px rgba(0, 0, 0, 0.16);
+      border-top: 1px solid rgba(16, 185, 129, 0.16);
+      transform: translateY(-130%);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition:
+        transform 0.32s cubic-bezier(0.2, 0.7, 0.2, 1),
+        opacity 0.25s ease,
+        visibility 0.32s ease;
+      max-height: calc(100dvh - var(--nav-h));
+      overflow-y: auto;
+      z-index: 125;
+    }
+  
+    .nav-links.open {
+      transform: translateY(0);
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
+    }
+  
+    .nav-links a:not(.btn) {
+      padding: 0.9rem 0.4rem;
+      border-bottom: 1px solid #f0f0ea;
+      border-radius: 0;
+      font-size: 1rem;
+      font-weight: 600;
+    }
+  
+    .nav-links a:not(.btn)::after {
+      left: 0;
+      right: auto;
+      width: 42px;
+      bottom: 4px;
+    }
+  
+    .nav-links a:not(.btn):last-of-type {
+      border-bottom: 0;
+    }
+  
+    .nav-links .nav-cta {
+      margin: 1rem 0 0;
+      justify-content: center;
+      width: 100%;
+      padding: 0.85rem 1.2rem;
+      animation: none;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .navbar-inner {
+      padding-inline: 0.25rem;
+    }
+  
+    .brand img {
+      height: 52px;
+    }
+  
+    .nav-links {
+      padding: 0.85rem 1.15rem 1.25rem;
+    }
+  }
