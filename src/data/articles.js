@@ -19,10 +19,10 @@ export const articles = [
     title: 'Introducing Chipukizi wa Mazingira',
     slug: 'introducing-chima',
     excerpt: 'Who we are, why youth are at the centre of our work, and the region we serve.',
-    image: '/images/articles/article-1',
+    image: '/images/articles/logo.jpeg',
     author: 'CHIMA Secretariat',
     category: 'About CHIMA',
-    date: '2026-10-01',
+    date: '2026-11-01',
     content: `
 Chipukizi wa Mazingira (CHIMA) is a youth-driven, community-based organisation established to promote environmental stewardship, climate resilience and self-reliance among the people of Northern Kenya and the Upper Eastern Region.
 
@@ -48,10 +48,10 @@ Our primary area of operation is Northern Kenya and the Upper Eastern Region, wi
     title: 'Where Indigenous Knowledge Meets Climate Science',
     slug: 'indigenous-knowledge-and-climate-science',
     excerpt: 'Why CHIMA works to bring pastoralist wisdom and modern climate-smart technology together.',
-    image: '/images/articles/article-2',
+    image: '/images/articles/ik.jpg',
     author: 'CHIMA Secretariat',
     category: 'Climate Resilience',
-    date: '2026-10-15',
+    date: '2026-12-15',
     content: `
 One of CHIMA's objectives is to integrate indigenous pastoralist knowledge with modern climate-smart technology.
 
@@ -71,10 +71,10 @@ Young people are well placed to connect both worlds, and CHIMA aims to support t
     title: 'Growing Trees, Restoring Ecosystems',
     slug: 'growing-trees-restoring-ecosystems',
     excerpt: 'Tree growing and ecosystem restoration as part of sustainable land use in the drylands.',
-    image: '/images/articles/article-3',
+    image: '/images/articles/TR.jpg',
     author: 'CHIMA Secretariat',
     category: 'Environment',
-    date: '2026-11-01',
+    date: '2026-12-12',
     content: `
 CHIMA promotes tree growing, ecosystem restoration and sustainable land use in line with national and county government priorities.
 
