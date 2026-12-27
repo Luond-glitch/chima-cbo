@@ -71,7 +71,7 @@ Young people are well placed to connect both worlds, and CHIMA aims to support t
     title: 'Growing Trees, Restoring Ecosystems',
     slug: 'growing-trees-restoring-ecosystems',
     excerpt: 'Tree growing and ecosystem restoration as part of sustainable land use in the drylands.',
-    image: '/images/articles/TR.jpg',
+    image: '/images/articles/tre.jpg',
     author: 'CHIMA Secretariat',
     category: 'Environment',
     date: '2026-12-12',

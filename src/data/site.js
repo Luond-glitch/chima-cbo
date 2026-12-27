@@ -85,11 +85,11 @@ export const contact = {
 
 // Gallery – add/replace entries freely. Put files in public/images/gallery/
 export const gallery = [
-  { id: 1, src: '/images/gallery/gallery-1', alt: 'Tree planting activity (placeholder)', caption: 'Tree growing and ecosystem restoration' },
-  { id: 2, src: '/images/gallery/gallery-2', alt: 'Dryland landscape (placeholder)', caption: 'Understanding our drylands' },
+  { id: 1, src: '/images/gallery/comm1.jpg', alt: 'Tree planting activity (placeholder)', caption: 'Tree growing and ecosystem restoration' },
+  { id: 2, src: '/images/gallery/comm2.jpg', alt: 'Dryland landscape (placeholder)', caption: 'Understanding our drylands' },
   { id: 3, src: '/images/gallery/gallery-3', alt: 'Water resource point (placeholder)', caption: 'Water resource management' },
   { id: 4, src: '/images/gallery/gallery-4', alt: 'Community meeting (placeholder)', caption: 'Community engagement' },
-  { id: 5, src: '/images/gallery/gallery-5', alt: 'Pastoralist community (placeholder)', caption: 'Pastoralist knowledge and climate science' },
+  { id: 5, src: '/images/gallery/comm3.jpg', alt: 'Pastoralist community (placeholder)', caption: 'Pastoralist knowledge and climate science' },
   { id: 6, src: '/images/gallery/gallery-6', alt: 'Youth training session (placeholder)', caption: 'Youth leadership training' },
   { id: 7, src: '/images/gallery/gallery-7', alt: 'Environmental education (placeholder)', caption: 'Environmental education and awareness' },
   { id: 8, src: '/images/gallery/gallery-8', alt: 'Field visit (placeholder)', caption: 'Field activities' },
