@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://chima-organisation.vercel.app/sitemap.xml
