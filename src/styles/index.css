@@ -832,7 +832,6 @@
         background-size: cover;
         background-position: center 30%;
         background-repeat: no-repeat;
-        filter: brightness(0.85) contrast(1.05); /* tones down the bright sky */
       }
       
       /* If <BgImage> or <img class="bg"> is still rendered, keep it matched */
@@ -919,7 +918,7 @@
     letter-spacing: -0.02em;
     color: #ffffff;              /* ← explicit white */
     text-wrap: balance;
-    text-shadow: 0 4px 24px rgba(0, 0, 0, 0.45);
+
   }
   
   .hero-lead {
@@ -928,8 +927,7 @@
     font-size: clamp(1rem, 1.5vw, 1.15rem);
     color: #d3094c(229, 229, 236, 0.041);
     font-weight: 600;
-    box-shadow: 0 10px 26px rgba(234, 238, 2, 0.4);
-    text-decoration: #047857;
+    
   }
   
   .hero-actions {
